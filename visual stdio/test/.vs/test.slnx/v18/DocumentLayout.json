@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B32B8A03-FC30-4DFC-9338-A59D5295B27D}|test\\test.vcxproj|E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B32B8A03-FC30-4DFC-9338-A59D5295B27D}|test\\test.vcxproj|solutionrelative:test\\4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B32B8A03-FC30-4DFC-9338-A59D5295B27D}|test\\test.vcxproj|E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B32B8A03-FC30-4DFC-9338-A59D5295B27D}|test\\test.vcxproj|solutionrelative:test\\3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B32B8A03-FC30-4DFC-9338-A59D5295B27D}|test\\test.vcxproj|E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B32B8A03-FC30-4DFC-9338-A59D5295B27D}|test\\test.vcxproj|solutionrelative:test\\2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B32B8A03-FC30-4DFC-9338-A59D5295B27D}|test\\test.vcxproj|E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B32B8A03-FC30-4DFC-9338-A59D5295B27D}|test\\test.vcxproj|solutionrelative:test\\1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "4.cpp",
+              "DocumentMoniker": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\4.cpp",
+              "RelativeDocumentMoniker": "test\\4.cpp",
+              "ToolTip": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\4.cpp",
+              "RelativeToolTip": "test\\4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-09-18T13:24:35.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "3.cpp",
+              "DocumentMoniker": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\3.cpp",
+              "RelativeDocumentMoniker": "test\\3.cpp",
+              "ToolTip": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\3.cpp",
+              "RelativeToolTip": "test\\3.cpp",
+              "ViewState": "AgIAACEBAAAAAAAAAADwvzcBAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-09-18T12:41:21.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "1.cpp",
+              "DocumentMoniker": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\1.cpp",
+              "RelativeDocumentMoniker": "test\\1.cpp",
+              "ToolTip": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\1.cpp",
+              "RelativeToolTip": "test\\1.cpp",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAQwL4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-09-18T08:47:43.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "2.cpp",
+              "DocumentMoniker": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\2.cpp",
+              "RelativeDocumentMoniker": "test\\2.cpp",
+              "ToolTip": "E:\\code\\DataStructure\\cpp\\visual stdio\\test\\test\\2.cpp",
+              "RelativeToolTip": "test\\2.cpp",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAQwBMBAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-09-18T08:47:26.682Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
